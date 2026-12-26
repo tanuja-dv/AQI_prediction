@@ -1,0 +1,2 @@
+pm25,pm10,no2,so2,co,o3,temperature,humidity,Predicted_AQI,Category,Timestamp
+25.4,45.8,35.6,8.2,1.2,85.3,28.1,68.5,127.9,Unhealthy for Sensitive Groups,2025-06-10 10:36:03

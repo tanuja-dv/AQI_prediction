@@ -1,0 +1,15 @@
+Random Forest Regressor Model
+R2 Score: 0.9851
+MSE: 37.50
+RMSE: 6.12
+
+Feature Importance:
+    feature  importance
+         CO    0.343110
+         O3    0.327310
+      PM2.5    0.173205
+        NO2    0.153450
+        SO2    0.001921
+   Humidity    0.000478
+       PM10    0.000317
+Temperature    0.000208
